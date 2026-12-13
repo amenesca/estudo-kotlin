@@ -3,6 +3,10 @@
  */
 package br.com.estudo
 
+val nomeApp = "TaskPro"     // Imutável (String inferida)
+var downloads = 120         // Mútavel (Int inferido)
+val preco: Double = 14.90   // Tipo Explícito (opcional aqui)
+
 class App {
     val greeting: String
         get() {
@@ -12,4 +16,6 @@ class App {
 
 fun main() {
     println(App().greeting)
+    val string = "$nomeApp custa R$ $preco e tem ${downloads * 2} visualizações"
+    println(string)
 }
